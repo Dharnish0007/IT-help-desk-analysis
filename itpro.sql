@@ -30,7 +30,7 @@ where Status = 'Closed';
 #Ticket + employee name
 select t.TicketId,e.EmployeeName,t.Priority,t.Status from itpro.tickets as t
 join itpro.employees as e
-on e.EmployeeId = e.EmployeeId;
+on t.EmployeeId = e.EmployeeId;
 
 #Ticket + agent name
 select t.TicketId,a.AgentId,t.Priority,t.Status from itpro.tickets as t
