@@ -21,7 +21,7 @@ where Priority='Critical';
 
 #list Critical which all are closed
 select * from itpro.tickets
-where Priority='Critical' and Status ='In Progress';
+where Priority='Critical' and Status ='Closed';
 
 #Average resolution time (closed only)
 select avg(ResolutionTimeHours) as avg_resol_time from itpro.tickets
